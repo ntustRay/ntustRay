@@ -1,28 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="182" viewBox="0 0 480 182" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="168" viewBox="0 0 380 168" role="img" aria-labelledby="title desc">
   <title id="title">MingRay · Full-Stack Engineer</title>
-  <desc id="desc">MingRay 的金色標記，以及延伸自標記轉折處的製圖線。</desc>
-  <defs>
-    <clipPath id="plate"><rect x="309" width="171" height="182"/></clipPath>
-  </defs>
+  <desc id="desc">MingRay 的金色 MR 標誌。專長為 TypeScript、React、Canvas 與 DuckDB。</desc>
+  <rect width="380" height="168" rx="4" fill="#1C2021"/>
+  <rect width="4" height="168" fill="#AFC3A7"/>
 
-  <rect width="480" height="182" fill="#191A19"/>
-  <g font-family="Geist, 'Helvetica Neue', Arial, sans-serif">
-    <text x="24" y="93" fill="#F4F1E9" font-size="63" font-weight="500" letter-spacing="-.045em">MingRay</text>
-    <text x="26" y="136" fill="#D0D0C9" font-size="26" letter-spacing="-.025em">Full-Stack Engineer</text>
+  <!-- MR Coding: mr-blog/public/brand-mark.svg -->
+  <g transform="translate(25 39) scale(0.93) translate(-31 -35)">
+    <path fill="#F7C653" d="M31 35 L60 58 L86 35 L96 35 L96 45 L70 65.5 L70 70 L60 77 L43 63 L43 94 L31 94 Z"/>
+    <path fill="#F7C653" d="M95.4 52.9 Q96 52.5 96 54 L96 94 L84 94 L84 70 L75.1 70 Q73.1 70 74.5 67.5 L93.4 53.7 Q94.9 52.6 95.4 52.9 Z"/>
   </g>
 
-  <g clip-path="url(#plate)">
-    <rect x="309" width="171" height="182" fill="#20211F"/>
-    <g transform="translate(335 36) scale(1.85) translate(-31 -35)">
-      <g fill="none" stroke="#42433C" stroke-width="0.5405">
-        <path d="M-20 35H150 M-20 94H150 M31 -20V155 M96 -20V155"/>
-        <path d="M-20 -5.45L145 125.41 M-20 128.77L145 -17.19" stroke-dasharray="1.4 2.1"/>
-      </g>
-      <!-- MR Coding: mr-blog/public/brand-mark.svg -->
-      <g fill="#F7C653">
-        <path d="M31 35 L60 58 L86 35 L96 35 L96 45 L70 65.5 L70 70 L60 77 L43 63 L43 94 L31 94 Z"/>
-        <path d="M95.4 52.9 Q96 52.5 96 54 L96 94 L84 94 L84 70 L75.1 70 Q73.1 70 74.5 67.5 L93.4 53.7 Q94.9 52.6 95.4 52.9 Z"/>
-      </g>
-    </g>
+  <g font-family="Arial, 'Noto Sans CJK TC', 'Microsoft JhengHei', sans-serif">
+    <text x="105" y="68" fill="#EDF0EA" font-size="46" font-weight="700" letter-spacing="-1.5">MingRay</text>
+    <text x="107" y="101" fill="#AFC3A7" font-size="23">Full-Stack Engineer</text>
+    <text x="25" y="144" fill="#BEC8C3" font-size="19">TypeScript · React · Canvas · DuckDB</text>
   </g>
 </svg>

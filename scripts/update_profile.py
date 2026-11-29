@@ -63,24 +63,24 @@ def card(title, subtitle, rows, bars=False):
         y = 91 + index * row_height
         body.extend([
             f'<text x="20" y="{y}">{escape(label)}</text>',
-            f'<text x="360" y="{y}" text-anchor="end" fill="#9CC7DF" '
+            f'<text x="360" y="{y}" text-anchor="end" fill="#EDF0EA" '
             f'font-family="Consolas, monospace">{escape(str(value))}</text>',
         ])
         if bars and str(value).endswith('%'):
             width = 340 * float(str(value)[:-1]) / 100
             body.extend([
-                f'<rect x="20" y="{y + 7}" width="340" height="3" fill="#3A3B36"/>',
-                f'<rect x="20" y="{y + 7}" width="{width:.2f}" height="3" fill="#9CC7DF"/>',
+                f'<rect x="20" y="{y + 7}" width="340" height="3" fill="#414A48"/>',
+                f'<rect x="20" y="{y + 7}" width="{width:.2f}" height="3" fill="#AFC3A7"/>',
             ])
     row_markup = '\n    '.join(body)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="380" height="{height}" viewBox="0 0 380 {height}" role="img" aria-labelledby="title description">
   <title id="title">{escape(title)}</title>
   <desc id="description">{escape(description)}</desc>
-  <rect x="0.5" y="0.5" width="379" height="{height - 1}" rx="4" fill="#20211F" stroke="#3A3B36"/>
-  <g font-family="Geist, Arial, 'Noto Sans CJK TC', 'Microsoft JhengHei', sans-serif" fill="#F4F1E9" font-size="16">
+  <rect x="0.5" y="0.5" width="379" height="{height - 1}" rx="4" fill="#252A2B" stroke="#414A48"/>
+  <g font-family="Geist, Arial, 'Noto Sans CJK TC', 'Microsoft JhengHei', sans-serif" fill="#EDF0EA" font-size="16">
     <text x="20" y="32" font-size="22" font-weight="600">{escape(title)}</text>
-    <text x="20" y="53" font-size="14" fill="#AAACA4">{escape(subtitle)}</text>
-    <path d="M20 66.5H360" stroke="#3A3B36"/>
+    <text x="20" y="53" font-size="14" fill="#BEC8C3">{escape(subtitle)}</text>
+    <path d="M20 66.5H360" stroke="#414A48"/>
     {row_markup}
   </g>
 </svg>

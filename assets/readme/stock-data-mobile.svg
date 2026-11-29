@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="388" viewBox="0 0 300 388" role="img" aria-labelledby="title desc" lang="zh-Hant">
+  <title id="title">工程師選股網的行情與追蹤清單資料流</title>
+  <desc id="desc">交易日台北時間 19:10、22:10 排程更新。GitHub Actions 驗證兩市場同日行情後將 JSON 快照整批發布至 data 分支。Next.js 以固定 SHA 讀行情。會員操作的追蹤清單另存 Supabase，以 RLS 授權本人。</desc>
+  <style>
+    text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', sans-serif}
+    .label {font-size: 20px; font-weight: 650; fill: #edf0ea}
+    .note {font-size: 15px; fill: #c3cdc7}
+    .mono {font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; font-size: 15px; fill: #c3d6bb}
+    .ink {fill: none; stroke: #b5cbaa; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round}
+  </style>
+  <rect width="300" height="388" rx="6" fill="#252a2b"/>
+  <text x="18" y="30" class="mono">交易日 19:10 / 22:10（台北）</text>
+  <path d="M18 43H282" stroke="#526157"/>
+  <!-- Data travels down this rail only after the last stage succeeds. -->
+  <g class="ink" stroke-width="1.5">
+    <path d="M29 91v29m-4-5 4 5 4-5 M29 154v29m-4-5 4 5 4-5 M29 217v29m-4-5 4 5 4-5" stroke="#81927f"/>
+    <path d="M18 66v4l11 11v5 M40 66v4L29 81"/>
+    <circle cx="18" cy="63" r="2.5"/><circle cx="40" cy="63" r="2.5"/>
+    <path d="M21 126h16l7 12-7 12H21l-7-12z" fill="#323d35"/><path d="m22 138 5 4 9-9"/>
+    <path d="M20 186h15l6 6v19H20z M35 186v6h6 M16 190v24h18 M25 197h10m-10 6h7"/>
+    <rect x="15" y="252" width="29" height="25" rx="2"/>
+    <path d="M15 260h29m-23-4h2m3 0h2m-7 8 3 3-3 3m7 0h7"/>
+  </g>
+  <g class="label">
+    <text x="59" y="76">TWSE ＋ TPEx</text>
+    <text x="59" y="139">GitHub Actions</text>
+    <text x="59" y="202">JSON 快照</text>
+    <text x="59" y="265">Next.js Server</text>
+  </g>
+  <g class="note">
+    <text x="59" y="99">上市、上櫃收盤行情</text>
+    <text x="59" y="162">核對兩市場交易日與結構</text>
+    <text x="59" y="225">整批發布至 data 分支</text>
+    <text x="59" y="288">查股時以固定 SHA 讀取</text>
+  </g>
+  <path d="M29 283v42h17" fill="none" stroke="#b5cbaa" stroke-dasharray="4 4" stroke-width="1.5"/>
+  <g class="ink" transform="translate(52 314)">
+    <path d="M5 9V5a6 6 0 0 1 12 0v4"/><rect x="1" y="9" width="20" height="16" rx="2"/><path d="M11 15v4"/>
+  </g>
+  <text x="84" y="334" class="label">Supabase 追蹤清單</text>
+  <text x="59" y="362" class="note">RLS 只允許會員讀寫自己的清單</text>
+</svg>

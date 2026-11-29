@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 0 860 264" role="img" aria-labelledby="title desc" lang="zh-Hant">
+  <title id="title">工程師選股網的行情與追蹤清單資料流</title>
+  <desc id="desc">台北時間交易日 19:10、22:10 排程抓取上市與上櫃行情。兩市場日期一致且驗證通過，GitHub Actions 才將 JSON 快照發布到 data 分支。查股時 Next.js 以固定 commit SHA 讀取快照。登入後的追蹤清單另存 Supabase，RLS 限制會員只能存取自己的資料列。</desc>
+  <style>
+    text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', sans-serif}
+    .label {font-size: 21px; font-weight: 650; fill: #edf0ea}
+    .note {font-size: 16px; fill: #c3cdc7}
+    .mono {font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; font-size: 15px; fill: #c3d6bb}
+    .ink {fill: none; stroke: #b5cbaa; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round}
+  </style>
+  <rect width="860" height="264" rx="7" fill="#252a2b"/>
+  <g class="mono">
+    <text x="28" y="31">收盤後發布</text>
+    <text x="632" y="31">查股時讀取</text>
+  </g>
+  <path d="M128 26H594 M733 26H832" fill="none" stroke="#526157"/>
+  <!-- Arrows show data movement from official quotes to the website. -->
+  <g class="ink">
+    <path d="M84 78H205m-6-5 6 5-6 5 M281 78H404m-6-5 6 5-6 5 M480 78H610m-6-5 6 5-6 5" stroke="#81927f"/>
+    <!-- Two market feeds join. -->
+    <path d="M32 66h13l12 12h20 M32 90h13l12-12"/>
+    <circle cx="29" cy="66" r="3"/><circle cx="29" cy="90" r="3"/>
+    <!-- A verification gate before publication. -->
+    <path d="M221 58h31l13 20-13 20h-31l-12-20z" fill="#323d35"/>
+    <path d="m226 78 8 7 14-15"/>
+    <!-- Versioned documents. -->
+    <path d="M425 60h23l11 11v24h-34z M448 60v12h11 M420 66h-4v35h35"/>
+    <path d="M433 80h15m-15 7h9"/>
+    <!-- Server reads a snapshot at one SHA. -->
+    <rect x="631" y="60" width="46" height="35" rx="3"/>
+    <path d="M632 70h44m-36-5h2m4 0h2m-8 15 4 4-4 4m10 0h9"/>
+  </g>
+  <g class="label">
+    <text x="28" y="132">TWSE ＋ TPEx</text>
+    <text x="212" y="132">GitHub Actions</text>
+    <text x="412" y="132">JSON 快照</text>
+    <text x="630" y="132">Next.js Server</text>
+  </g>
+  <g class="note">
+    <text x="28" y="160">上市、上櫃收盤行情</text>
+    <text x="212" y="160">核對交易日與結構</text>
+    <text x="412" y="160">整批發布至 data 分支</text>
+    <text x="630" y="160">以固定 SHA 讀取</text>
+  </g>
+  <path d="M28 186H587" stroke="#526157"/>
+  <text x="28" y="216" class="mono">19:10 / 22:10</text>
+  <text x="28" y="242" class="note">交易日排程（台北時間），缺漏時隔日補查。</text>
+  <!-- Member actions use a separate store, drawn with a dashed connector. -->
+  <path d="M654 172v27h-83" fill="none" stroke="#b5cbaa" stroke-dasharray="4 4" stroke-width="1.5"/>
+  <g class="ink" transform="translate(552 204)">
+    <path d="M5 9V5a6 6 0 0 1 12 0v4"/><rect x="1" y="9" width="20" height="16" rx="2"/>
+    <path d="M11 15v4"/>
+  </g>
+  <text x="589" y="219" class="label">Supabase 追蹤清單</text>
+  <text x="589" y="244" class="note">會員操作時，RLS 只允許本人讀寫</text>
+</svg>
