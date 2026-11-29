@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="384" viewBox="0 0 320 384" role="img" aria-labelledby="title desc">
+  <title id="title">三面後視鏡的水平視野</title>
+  <desc id="desc">慢慢停的相機配置俯視示意。車頭朝上，左右鏡各向外偏約 16 度，水平視角各 64 度。中央鏡朝正後方，水平視角 72 度。</desc>
+  <!-- Source: https://github.com/ntustRay/parallel-parking-lab/blob/12b4340c786989a9b88302fe1ebdadcc0d5e16df/camera-rig.js#L23-L50 -->
+  <rect width="320" height="384" rx="6" fill="#1C2021"/>
+  <g font-family="Arial, PingFang TC, Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+    <text x="19" y="30" fill="#C0CBC1" font-size="16">慢慢停 / 相機配置示意</text>
+    <text x="18" y="64" fill="#EDF0EA" font-size="25" font-weight="700">三面後視鏡的水平視野</text>
+    <path d="M19 80H301" stroke="#47504D"/>
+    <g transform="translate(-14 76)"><!-- Top-down camera geometry: side axes atan(3.5 / 12) from the rear axis. -->
+    <g transform="translate(174 75)" stroke-linejoin="round" stroke-linecap="round">
+      <g fill="#AFC3A7" fill-opacity=".11" stroke="#778D78" stroke-width="1.2">
+        <path d="M-25.5 -11.75 l-104.5 93.1 a140 140 0 0 0 142.5 41.6 Z"/>
+        <path d="M25.5 -11.75 l104.5 93.1 a140 140 0 0 1 -142.5 41.6 Z"/>
+      </g>
+      <path d="M0 15 l-72.9 100.3 a124 124 0 0 0 145.8 0 Z" fill="#E0BF7F" fill-opacity=".09" stroke="#A88D5F" stroke-width="1.2"/>
+      <g fill="none" stroke-width="1.8" stroke-dasharray="4 4">
+        <path d="M-25.5 -11.75 l-40.1 137.6 M25.5 -11.75 l40.1 137.6" stroke="#AFC3A7"/>
+        <path d="M0 15 v126" stroke="#E0BF7F"/>
+      </g>
+      <!-- Vehicle outline, glazing, wheels and camera locations. Nose points up. -->
+      <g fill="#161A1B" stroke="#72817D" stroke-width="1">
+        <rect x="-23" y="-35" width="5" height="16" rx="2"/>
+        <rect x="18" y="-35" width="5" height="16" rx="2"/>
+        <rect x="-23" y="27" width="5" height="16" rx="2"/>
+        <rect x="18" y="27" width="5" height="16" rx="2"/>
+      </g>
+      <path d="M-16 -52 Q0 -57 16 -52 Q21 -50 21 -41 L22 31 Q22 46 17 52 Q0 56 -17 52 Q-22 46 -22 31 L-21 -41 Q-21 -50 -16 -52 Z" fill="#37413F" stroke="#DCE3D9" stroke-width="1.6"/>
+      <path d="M-17 -24 Q0 -29 17 -24 L14 -9 Q0 -12 -14 -9 Z M-14 24 Q0 27 14 24 L17 37 Q0 42 -17 37 Z" fill="#202628" stroke="#A2AEAA" stroke-width="1"/>
+      <path d="M-16 -6 L-16 20 M16 -6 L16 20 M-11 -48 Q0 -50 11 -48 M-12 48 Q0 51 12 48" fill="none" stroke="#889693" stroke-width="1"/>
+      <path d="M-20 -14 l-7 2 1 4 6 -1 M20 -14 l7 2 -1 4 -6 -1" stroke="#AFC3A7" fill="#859A86" stroke-width="1"/>
+      <g stroke="#202526" stroke-width="1.2">
+        <circle cx="-25.5" cy="-11.75" r="3.4" fill="#AFC3A7"/>
+        <circle cx="25.5" cy="-11.75" r="3.4" fill="#AFC3A7"/>
+        <circle cx="0" cy="15" r="3.4" fill="#E0BF7F"/>
+      </g>
+    </g></g>
+    <g text-anchor="middle" font-size="17" font-weight="600">
+      <text x="73" y="302" fill="#AFC3A7">左鏡 64°</text>
+      <text x="160" y="316" fill="#E0BF7F">中央 72°</text>
+      <text x="247" y="302" fill="#AFC3A7">右鏡 64°</text>
+    </g>
+    <path d="M19 335H301" stroke="#47504D"/>
+    <text x="19" y="364" font-size="17" fill="#D0D7D1">側鏡向外偏約 16°，中央鏡看正後方。</text>
+  </g>
+</svg>

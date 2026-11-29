@@ -1,54 +1,72 @@
 <h1>
   <picture>
     <source media="(max-width: 900px)" srcset="assets/header-mobile.svg" />
-    <img src="assets/header.svg" width="1040" alt="MingRay · Full-Stack Engineer" />
+    <img src="assets/header.svg" width="900" alt="MingRay · Full-Stack Engineer，關注 TypeScript、React、Canvas 與 DuckDB" />
   </picture>
 </h1>
 
-我是 MingRay，從前端走到全端。工作上，我用 TypeScript、React、Canvas 和 DuckDB 查詢大量資料、繪製互動圖表。工作之外，我做瀏覽器影像工具，也做過一款能坐進駕駛座練習停車的 3D 遊戲。
+工作上用 DuckDB 查詢大量資料，用 React 和 Canvas 把結果畫成可以操作的圖表。下面的 Side Projects 都是 **MingRay 與 Codex 共同開發**的作品。這裡挑了三個實作細節，從遊戲裡的一面後視鏡，談到資料更新和元件的邊界條件。
 
-[閱讀 MR Coding 技術筆記](https://ntustray.github.io/mr-blog/) · [瀏覽公開專案](https://github.com/ntustRay?tab=repositories)
+[MR Coding 技術筆記](https://ntustray.github.io/mr-blog/) · [GitHub Kanban](https://github-kanban-ntustray.vercel.app/) · [所有公開專案](https://github.com/ntustRay?tab=repositories)
 
-## 精選作品
+## <img src="assets/readme/icons/blocks.svg" width="26" height="26" alt="" /> 作品裡的工程細節
 
-### 慢慢停 · Parallel Parking Lab
+### 慢慢停 · 三面後視鏡各看哪裡？
 
-坐進駕駛座，從三面後視鏡判斷車身和路緣的距離。可以先看分步示範，再自己練習路邊停車、倒車入庫、S 彎和迴轉。我用 Three.js 和 WebGL 做出車輛動態與碰撞判定，也把練習場打包成可離線執行的單一 HTML。
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/readme/parking-mirrors-mobile.svg" />
+  <img src="assets/readme/parking-mirrors.svg" width="900" alt="車身俯視圖。中央鏡朝向正後方，水平視角 72°。左右側鏡各朝外約 16°，水平視角各 64°。" />
+</picture>
 
-[![慢慢停的第一人稱駕駛畫面，從中央與左右後視鏡可以看到車後的街道](assets/readme/parallel-parking.webp)](https://ntustray.github.io/parallel-parking-lab/)
+從駕駛座倒車入庫時，中央鏡用來看車後的路況，側鏡可以觀察車身和格線之間的距離。在 Three.js 裡，鏡頭朝向和視角是兩個獨立設定。圖中的虛線是鏡頭指向，扇形才是它能看到的範圍。可以打開分步示範，暫停後放大鏡面，對照同一時刻的三幅畫面。
 
-**[進入停車練習場](https://ntustray.github.io/parallel-parking-lab/)** · [查看原始碼](https://github.com/ntustRay/parallel-parking-lab)
+[進入停車練習場](https://ntustray.github.io/parallel-parking-lab/) · [查看實機畫面](assets/readme/parallel-parking.webp) · [鏡頭設定原始碼](https://github.com/ntustRay/parallel-parking-lab/blob/12b4340c786989a9b88302fe1ebdadcc0d5e16df/camera-rig.js#L23-L50)
 
-### 瀏覽器影像工具
+### 工程師選股網 · 一次查詢讀到哪一天的行情？
 
-- **Shade Lab · AR 妝容** — 開啟相機或選一張照片，並排比較上妝前後的差異。MediaPipe 追蹤臉部，WebGL2 合成妝效，照片留在裝置上。[試用妝容](https://shade-room.vercel.app/)
-- **Pixel Workbench** — 在瀏覽器用 Canvas 和 MediaPipe 替人像去背、製作貼紙、遮住人臉，再把整批結果匯出成 ZIP。[開啟圖片工作台](https://pixel-workbench-eta.vercel.app/) · [原始碼](https://github.com/ntustRay/pixel-workbench)
-- **Framecheck** — 把兩個版本的 UI 截圖配對，同步縮放、拖曳，檢查哪些像素改變了。圖片比對在 Web Worker 裡執行。[試用截圖比對](https://visual-regression-hub.vercel.app/demo) · [架構說明](https://visual-regression-hub.vercel.app/source)
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/readme/stock-data-mobile.svg" />
+  <img src="assets/readme/stock-data.svg" width="900" alt="GitHub Actions 驗證上市與上櫃行情後發布 JSON 快照。Next.js 以同一個 commit SHA 讀取當次查詢所需檔案，會員追蹤清單由 Supabase 和 RLS 管理。" />
+</picture>
 
-### 資料與學習工具
+如果上市行情已經更新、上櫃還停在前一個交易日，直接合併會讓同一張篩選表混進兩天的價格。更新程式會重抓並核對日期，必要資料仍不齊時，網站繼續提供上一份完整快照。讀取時固定同一個 commit SHA，同一次讀取用到的索引與個股資料就能對應到同一版。
 
-- **工程師選股網** — 用多個條件篩選台股，再看個股走勢、財報與同業比較。GitHub Actions 更新公開行情，會員可以另存追蹤清單。[開啟選股器](https://engineer-stock-web.vercel.app/) · [資料更新程式](https://github.com/ntustRay/engineer-stock-data)
-- **職域圖譜** — 探索雙北工程職缺，對照自己的技能與職缺原文，再用履歷工作室整理可列印的 PDF。[原始碼與本機啟動方式](https://github.com/ntustRay/ai-engineer-job-platform) · [資料規劃](https://github.com/ntustRay/ai-engineer-job-data)
-- **Dev Map Lab** — 沿著學習路線讀教材、寫筆記，在瀏覽器執行 JS／TS 題目的測資。用 QuickJS WASM 和 Web Worker 隔離程式執行，IndexedDB 保存學習進度。[原始碼與本機啟動方式](https://github.com/ntustRay/dev-map-lab)
+[試用選股器](https://engineer-stock-web.vercel.app/) · [公開資料更新程式](https://github.com/ntustRay/engineer-stock-data) · [快照與會員資料的架構拆解](https://ntustray.github.io/mr-blog/posts/engineer-stock-09-architecture/)
 
-<details>
-<summary>專案管理、React 元件與本機編輯器</summary>
+### React DateTime Range Picker · 什麼時候該重新查詢？
 
-- **GitHub Kanban** — 把 GitHub repositories 放上六欄看板，用拖曳或 Agent API 更新進度與備註。[開啟看板](https://github-kanban-ntustray.vercel.app/) · [免登入試用](https://github-kanban-ntustray.vercel.app/demo) · [原始碼](https://github.com/ntustRay/github-kanban)
-- **React DateTime Range Picker** — 為圖表和 logs 選取時間區間。元件以時間戳記交換資料，支援 IANA 時區，分開處理編輯中的範圍和已送出的範圍。[試用元件](https://ntustray.github.io/react-datetime-range-picker/) · [npm](https://www.npmjs.com/package/@ntustray/react-datetime-range-picker) · [原始碼](https://github.com/ntustRay/react-datetime-range-picker)
-- **Markdown Reader** — 用 Tauri 與 TypeScript 製作的本機 Markdown 編輯器。[原始碼](https://github.com/ntustRay/markdown-file-reader)
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/range-contract-mobile.svg" />
+  <img src="assets/range-contract.svg" width="900" alt="有效編輯觸發 onChange 更新草稿，套用完整區間才觸發 onCommit。查詢 UTC 6 月 10 日時，當天 00:00 算入，6 月 11 日 00:00 歸入隔天。" />
+</picture>
 
-</details>
+圖表可以把輸入欄位接到 `onChange`，把資料查詢接到 `onCommit`。這樣使用者改完起點、還在選終點時，圖表能繼續顯示上一次套用的結果。查詢採用半開區間 `[start, end)`，剛好在午夜的紀錄只會落進新的一天。元件傳遞 epoch 毫秒，顯示時才套用 IANA 時區。
 
-## MR Coding 技術筆記
+[試選時間範圍](https://ntustray.github.io/react-datetime-range-picker/) · [元件 API 與範例](https://github.com/ntustRay/react-datetime-range-picker#range-contract) · [npm](https://www.npmjs.com/package/@ntustray/react-datetime-range-picker)
 
-我用繁體中文記下實作時遇到的問題、試過的做法，以及怎麼驗證結果。
+## <img src="assets/readme/icons/layers.svg" width="26" height="26" alt="" /> 更多共作專案
 
-- [Coding Agent 需要多少 Harness？](https://ntustray.github.io/mr-blog/posts/coding-agent-harness-176-configurations/) 把研究裡的 176 組實驗拆開看，釐清規劃、工具和上下文設定各自影響了什麼。
-- [AI 都會寫程式了，刷 LeetCode 還在練什麼？](https://ntustray.github.io/mr-blog/posts/ai-era-leetcode-thinking/) 從讀題、對齊輸入輸出到解釋取捨，整理我會帶回工作現場的練習。
-- [Bun + Biome：讓 Agent 每次重跑都快一點](https://ntustray.github.io/mr-blog/posts/bun-biome-agent-iteration-compound-time/) 把一次性的環境準備和每輪檢查分開算，看看工具省下的時間花在哪裡。
+| 專案 | 實作重點與入口 |
+| --- | --- |
+| **Shade Lab** | MediaPipe 追蹤臉部，WebGL2 把妝效疊回相機或照片，可以並排比對前後差異。照片留在裝置上。[試用 AR 妝容](https://shade-room.vercel.app/) |
+| **Pixel Workbench** | 在瀏覽器裡人像去背、產生貼紙或替人臉加上馬賽克，同一批圖片能一起匯出 ZIP。[圖片工作台](https://pixel-workbench-eta.vercel.app/) · [原始碼](https://github.com/ntustRay/pixel-workbench) |
+| **Framecheck** | Web Worker 負責逐像素比對，兩張截圖可以同步縮放、拖曳，讓審核者找到變動的位置。[試用截圖比對](https://visual-regression-hub.vercel.app/demo) · [架構說明](https://visual-regression-hub.vercel.app/source) |
+| **職域圖譜** | 把技能比對結果連回雙北職缺的原句，也能在履歷工作室編輯草稿、列印 PDF。[原始碼與本機啟動](https://github.com/ntustRay/ai-engineer-job-platform) · [資料規劃](https://github.com/ntustRay/ai-engineer-job-data) |
+| **Dev Map Lab** | JS／TS 題目交給 Worker 裡的 QuickJS WASM 執行，筆記、作答與程式草稿存入 IndexedDB。[原始碼與本機啟動](https://github.com/ntustRay/dev-map-lab) |
+| **GitHub Kanban** | 用六欄看板整理 repositories，拖曳或透過 Agent API 更新進度與備註。[免登入試用](https://github-kanban-ntustray.vercel.app/demo) · [原始碼](https://github.com/ntustRay/github-kanban) |
+| **Markdown Reader** | 用 Tauri 和 TypeScript 製作的本機 Markdown 編輯器。[原始碼](https://github.com/ntustRay/markdown-file-reader) |
 
-[瀏覽所有文章](https://ntustray.github.io/mr-blog/archive/)
+## <img src="assets/readme/icons/check-check.svg" width="26" height="26" alt="" /> 和 Codex 一起開發
+
+合作從一個能重現的問題開始。像是「午夜那筆資料會被算幾次」或「兩個市場的日期不同時，訪客會看到什麼」。先把預期結果說清楚，再一起比較做法、實作和補測試。Code review 時逐段讀 diff，回到同一個情境驗收，遇到不確定的行為，就查原始碼或用最小案例驗證。
+
+## <img src="assets/readme/icons/book-open.svg" width="26" height="26" alt="" /> MR Coding 技術筆記
+
+- [Coding Agent 需要多少 Harness？](https://ntustray.github.io/mr-blog/posts/coding-agent-harness-176-configurations/) 從 176 組實驗比較規劃、工具與上下文設定，讀懂哪些結論可以帶回自己的工作流程。
+- [AI 都會寫程式了，刷 LeetCode 還在練什麼？](https://ntustray.github.io/mr-blog/posts/ai-era-leetcode-thinking/) 從讀題、對齊輸入輸出到解釋取捨，整理能帶回工作現場的練習。
+- [Bun + Biome：讓 Agent 每次重跑都快一點](https://ntustray.github.io/mr-blog/posts/bun-biome-agent-iteration-compound-time/) 分開計算一次性的環境準備與每一輪檢查，看看省下的時間落在哪裡。
+
+[瀏覽全部繁中筆記](https://ntustray.github.io/mr-blog/archive/)
 
 <details>
 <summary>最新五篇文章，每日更新</summary>
@@ -63,10 +81,6 @@
 
 </details>
 
-## 我如何與 AI 一起工作
-
-我先用領域知識釐清需求，寫下能驗收的行為，再和 Agent 做一個小到可以驗證的改動。遇到異常就一起追根因，保留能重現問題的案例。合併前我會逐段讀 diff，跑過代表性的端到端流程，把還有疑問的取捨帶回團隊討論。
-
 <details>
 <summary>近期 GitHub 動態與語言統計</summary>
 
@@ -79,8 +93,8 @@
 <!-- REPOS:END -->
 
 <p>
-  <img align="top" src="assets/stats.svg" width="380" alt="公開原創 GitHub 專案、Stars 與 Forks 數量" />
-  <img align="top" src="assets/top-langs.svg" width="380" alt="公開原創專案的語言分布，以原始碼位元組計算" />
+  <img align="top" src="assets/stats.svg" width="380" alt="公開專案、Stars 與 Forks 數量" />
+  <img align="top" src="assets/top-langs.svg" width="380" alt="公開專案的語言分布，以原始碼位元組計算" />
 </p>
 
 </details>
@@ -88,3 +102,5 @@
 <!-- UPDATED:START -->
 <sub>更新於 2026-11-29 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
+
+<sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
