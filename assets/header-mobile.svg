@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-labelledby="title desc"><title id="title">MingRay｜Full-Stack Engineer</title><desc id="desc">MingRay 個人首頁，石墨灰與鼠尾草綠。</desc><rect width="600" height="260" rx="4" fill="#1C2021"/><rect width="6" height="260" fill="#AFC3A7"/><g transform="translate(2 33) scale(1.35)"><path fill="#AFC3A7" d="M31 35 L60 58 L86 35 L96 35 L96 45 L70 65.5 L70 70 L60 77 L43 63 L43 94 L31 94 Z"/><path fill="#AFC3A7" d="M95.4 52.9 Q96 52.5 96 54 L96 94 L84 94 L84 70 L75.1 70 Q73.1 70 74.5 67.5 L93.4 53.7 Q94.9 52.6 95.4 52.9 Z"/></g><text x="160" y="116" fill="#EDF0EA" font-family="Arial,'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-size="65" font-weight="700">MingRay</text><text x="163" y="164" fill="#AFC3A7" font-family="Arial,'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-size="32">Full-Stack Engineer</text><text x="44" y="224" fill="#BEC8C3" font-family="Arial,'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-size="25">TypeScript · React · Canvas · DuckDB</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="182" viewBox="0 0 480 182" role="img" aria-labelledby="title desc">
+  <title id="title">MingRay · Full-Stack Engineer</title>
+  <desc id="desc">MingRay 的金色標記，以及延伸自標記轉折處的製圖線。</desc>
+  <defs>
+    <clipPath id="plate"><rect x="309" width="171" height="182"/></clipPath>
+  </defs>
+
+  <rect width="480" height="182" fill="#191A19"/>
+  <g font-family="Geist, 'Helvetica Neue', Arial, sans-serif">
+    <text x="24" y="93" fill="#F4F1E9" font-size="63" font-weight="500" letter-spacing="-.045em">MingRay</text>
+    <text x="26" y="136" fill="#D0D0C9" font-size="26" letter-spacing="-.025em">Full-Stack Engineer</text>
+  </g>
+
+  <g clip-path="url(#plate)">
+    <rect x="309" width="171" height="182" fill="#20211F"/>
+    <g transform="translate(335 36) scale(1.85) translate(-31 -35)">
+      <g fill="none" stroke="#42433C" stroke-width="0.5405">
+        <path d="M-20 35H150 M-20 94H150 M31 -20V155 M96 -20V155"/>
+        <path d="M-20 -5.45L145 125.41 M-20 128.77L145 -17.19" stroke-dasharray="1.4 2.1"/>
+      </g>
+      <!-- MR Coding: mr-blog/public/brand-mark.svg -->
+      <g fill="#F7C653">
+        <path d="M31 35 L60 58 L86 35 L96 35 L96 45 L70 65.5 L70 70 L60 77 L43 63 L43 94 L31 94 Z"/>
+        <path d="M95.4 52.9 Q96 52.5 96 54 L96 94 L84 94 L84 70 L75.1 70 Q73.1 70 74.5 67.5 L93.4 53.7 Q94.9 52.6 95.4 52.9 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

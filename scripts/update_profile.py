@@ -55,22 +55,33 @@ def section(text, tag, body):
 
 
 def card(title, subtitle, rows, bars=False):
+    row_height = 37 if bars else 31
+    height = 76 + len(rows) * row_height
+    description = '，'.join([subtitle, *(f'{label} {value}' for label, value in rows)])
     body = []
     for index, (label, value) in enumerate(rows):
-        y = 122 + index * 42
-        body.append(f'<text x="28" y="{y}" font-size="19" fill="#EDF0EA">{escape(label)}</text>'
-                    f'<text x="472" y="{y}" text-anchor="end" font-size="21" font-weight="600" fill="#EDF0EA">{escape(str(value))}</text>')
+        y = 91 + index * row_height
+        body.extend([
+            f'<text x="20" y="{y}">{escape(label)}</text>',
+            f'<text x="360" y="{y}" text-anchor="end" fill="#9CC7DF" '
+            f'font-family="Consolas, monospace">{escape(str(value))}</text>',
+        ])
         if bars and str(value).endswith('%'):
-            width = 155 * float(str(value)[:-1]) / 100
-            body.append(f'<rect x="215" y="{y - 13}" width="155" height="10" rx="3" fill="#414A48"/>'
-                        f'<rect x="215" y="{y - 13}" width="{width:.2f}" height="10" rx="3" fill="#AFC3A7"/>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 386" role="img" aria-label="{escape(title, quote=True)}">
-  <rect x="1" y="1" width="498" height="384" rx="4" fill="#252A2B" stroke="#414A48" stroke-width="2"/>
-  <g font-family="Arial, 'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
-    <text x="28" y="44" font-size="27" font-weight="700" fill="#EDF0EA">{escape(title)}</text>
-    <text x="28" y="72" font-size="14" fill="#BEC8C3">{escape(subtitle)}</text>
-    <path d="M28 89H472" stroke="#414A48"/>
-    {''.join(body)}
+            width = 340 * float(str(value)[:-1]) / 100
+            body.extend([
+                f'<rect x="20" y="{y + 7}" width="340" height="3" fill="#3A3B36"/>',
+                f'<rect x="20" y="{y + 7}" width="{width:.2f}" height="3" fill="#9CC7DF"/>',
+            ])
+    row_markup = '\n    '.join(body)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="380" height="{height}" viewBox="0 0 380 {height}" role="img" aria-labelledby="title description">
+  <title id="title">{escape(title)}</title>
+  <desc id="description">{escape(description)}</desc>
+  <rect x="0.5" y="0.5" width="379" height="{height - 1}" rx="4" fill="#20211F" stroke="#3A3B36"/>
+  <g font-family="Geist, Arial, 'Noto Sans CJK TC', 'Microsoft JhengHei', sans-serif" fill="#F4F1E9" font-size="16">
+    <text x="20" y="32" font-size="22" font-weight="600">{escape(title)}</text>
+    <text x="20" y="53" font-size="14" fill="#AAACA4">{escape(subtitle)}</text>
+    <path d="M20 66.5H360" stroke="#3A3B36"/>
+    {row_markup}
   </g>
 </svg>
 '''

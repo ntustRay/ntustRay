@@ -1,94 +1,57 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-  <img src="assets/header.svg" width="900" alt="MingRay｜Full-Stack Engineer，關注 TypeScript、React、Canvas 與 DuckDB" />
-</picture>
+<h1>
+  <picture>
+    <source media="(max-width: 900px)" srcset="assets/header-mobile.svg" />
+    <img src="assets/header.svg" width="1040" alt="MingRay · Full-Stack Engineer" />
+  </picture>
+</h1>
 
-# MingRay｜Full-Stack Engineer
+我是 MingRay，從前端走到全端。工作上，我用 TypeScript、React、Canvas 和 DuckDB 查詢大量資料、繪製互動圖表。工作之外，我做瀏覽器影像工具，也做過一款能坐進駕駛座練習停車的 3D 遊戲。
 
-我是 MingRay，從 Frontend 走向 Full Stack。目前的工作以 TypeScript、React、Canvas 與 DuckDB 為主，處理大型資料的查詢、圖表繪製與互動效能。
+[閱讀 MR Coding 技術筆記](https://ntustray.github.io/mr-blog/) · [瀏覽公開專案](https://github.com/ntustRay?tab=repositories)
 
-工作之外，我做第一人稱 3D 遊戲、瀏覽器影像工具與全端應用，也把實作過程中的問題、技術選擇與驗證方式整理成繁中筆記。
+## 精選作品
 
-[技術部落格](https://ntustray.github.io/mr-blog/) · [GitHub Kanban](https://github-kanban-ntustray.vercel.app/) · [公開 Repositories](https://github.com/ntustRay?tab=repositories)
+### 慢慢停 · Parallel Parking Lab
 
-## <img src="assets/readme/icons/blocks.svg" width="26" height="26" alt="" /> 精選 Side Projects
+坐進駕駛座，從三面後視鏡判斷車身和路緣的距離。可以先看分步示範，再自己練習路邊停車、倒車入庫、S 彎和迴轉。我用 Three.js 和 WebGL 做出車輛動態與碰撞判定，也把練習場打包成可離線執行的單一 HTML。
 
-| 專案 | 已實作的功能 | 技術重點 | 入口 |
-| --- | --- | --- | --- |
-| **慢慢停 · Parallel Parking Lab** | 第一人稱停車遊戲；三面後視鏡、路邊停車、倒車入庫、S 彎與迴轉，附分步教學與示範。 | Three.js、WebGL、車輛動態與碰撞判定；可打包成單一離線 HTML。 | [開始練習](https://ntustray.github.io/parallel-parking-lab/) · [Source](https://github.com/ntustRay/parallel-parking-lab) |
-| **工程師選股網** | 台股多條件選股、個股行情與財報、公司比較、會員追蹤清單。 | Next.js、TypeScript、ECharts、Supabase Auth；股票資料由 GitHub Actions 更新 JSON，會員資料另外保存。 | [Demo](https://engineer-stock-web.vercel.app/) · [公開資料 Pipeline](https://github.com/ntustRay/engineer-stock-data) |
-| **Shade Lab · AR妝容** | 照片與相機即時試妝、十一種妝效、A／B 比較、妝容儲存與 PNG 匯出。 | React、TypeScript、MediaPipe、WebGL2；Worker 臉部追蹤與 Shader 合成，照片留在裝置。 | [Demo](https://shade-room.vercel.app/) |
-| **Dev Map Lab** | JS／TS 學習路線、四種題型、程式測資執行、教材註記與個人筆記。 | Next.js、QuickJS WASM、Web Worker、IndexedDB；程式執行與 UI 分開，學習資料保存在本機。 | [Source](https://github.com/ntustRay/dev-map-lab) |
-| **Pixel Workbench** | 人像去背、貼紙、人臉馬賽克、裁切、調色、銳化、浮水印與批次 ZIP 匯出。 | React、TypeScript、Canvas、MediaPipe；瀏覽器處理圖片，不需帳號或 API key。 | [Demo](https://pixel-workbench-eta.vercel.app/) · [Source](https://github.com/ntustRay/pixel-workbench) |
-| **Visual Regression Hub · Framecheck** | 圖片批量配對、四種差異檢視、縮放與同步拖曳、結果保存、審核與可撤銷分享。 | Next.js、pixelmatch、Web Worker、Supabase；獨立 Diff Core、私人圖片儲存與 RLS。 | [Demo](https://visual-regression-hub.vercel.app/demo) · [架構說明](https://visual-regression-hub.vercel.app/source) |
+[![慢慢停的第一人稱駕駛畫面，從中央與左右後視鏡可以看到車後的街道](assets/readme/parallel-parking.webp)](https://ntustray.github.io/parallel-parking-lab/)
 
-Dev Map Lab 尚未公開部署，會員收信與完整操作流程仍待驗證。Shade Lab、工程師選股網與 Visual Regression Hub 目前提供公開 Demo，原始碼未公開。
+**[進入停車練習場](https://ntustray.github.io/parallel-parking-lab/)** · [查看原始碼](https://github.com/ntustRay/parallel-parking-lab)
 
-## <img src="assets/readme/icons/compass.svg" width="26" height="26" alt="" /> 接下來：AI Engineer Job Platform
+### 瀏覽器影像工具
 
-下一個 Side Project 是 **AI Engineer Job Platform**。目前處於規劃階段，已建立 [平台 Repository](https://github.com/ntustRay/ai-engineer-job-platform) 與 [資料 Repository](https://github.com/ntustRay/ai-engineer-job-data)，功能與部署尚未開始。
+- **Shade Lab · AR 妝容** — 開啟相機或選一張照片，並排比較上妝前後的差異。MediaPipe 追蹤臉部，WebGL2 合成妝效，照片留在裝置上。[試用妝容](https://shade-room.vercel.app/)
+- **Pixel Workbench** — 在瀏覽器用 Canvas 和 MediaPipe 替人像去背、製作貼紙、遮住人臉，再把整批結果匯出成 ZIP。[開啟圖片工作台](https://pixel-workbench-eta.vercel.app/) · [原始碼](https://github.com/ntustRay/pixel-workbench)
+- **Framecheck** — 把兩個版本的 UI 截圖配對，同步縮放、拖曳，檢查哪些像素改變了。圖片比對在 Web Worker 裡執行。[試用截圖比對](https://visual-regression-hub.vercel.app/demo) · [架構說明](https://visual-regression-hub.vercel.app/source)
 
-## <img src="assets/readme/icons/workflow.svg" width="26" height="26" alt="" /> 專案管理與元件
+### 資料與學習工具
 
-| 專案 | 用途與實作重點 | 入口 |
-| --- | --- | --- |
-| **GitHub Kanban** | 用 GitHub 登入，將 Repositories 放進六欄看板；支援拖曳、備註、黑／淺色主題與 Agent API。 | [開啟看板](https://github-kanban-ntustray.vercel.app/) · [免登入試用](https://github-kanban-ntustray.vercel.app/demo) · [Source](https://github.com/ntustRay/github-kanban) |
-| **React DateTime Range Picker** | 給分析、圖表與 Logs 使用的 React 元件；Timestamp-first API、IANA 時區、Draft／Commit 分離與半開區間 `[start, end)`。 | [Demo](https://ntustray.github.io/react-datetime-range-picker/) · [npm](https://www.npmjs.com/package/@ntustray/react-datetime-range-picker) · [Source](https://github.com/ntustRay/react-datetime-range-picker) |
-
-## <img src="assets/readme/icons/book-open.svg" width="26" height="26" alt="" /> 技術筆記
-
-[**MR Blog**](https://ntustray.github.io/mr-blog/) 保存專案實作、工具選型與工程判斷。網站使用 Astro、TypeScript、Markdown 與 Pagefind，部署在 GitHub Pages。
+- **工程師選股網** — 用多個條件篩選台股，再看個股走勢、財報與同業比較。GitHub Actions 更新公開行情，會員可以另存追蹤清單。[開啟選股器](https://engineer-stock-web.vercel.app/) · [資料更新程式](https://github.com/ntustRay/engineer-stock-data)
+- **職域圖譜** — 探索雙北工程職缺，對照自己的技能與職缺原文，再用履歷工作室整理可列印的 PDF。[原始碼與本機啟動方式](https://github.com/ntustRay/ai-engineer-job-platform) · [資料規劃](https://github.com/ntustRay/ai-engineer-job-data)
+- **Dev Map Lab** — 沿著學習路線讀教材、寫筆記，在瀏覽器執行 JS／TS 題目的測資。用 QuickJS WASM 和 Web Worker 隔離程式執行，IndexedDB 保存學習進度。[原始碼與本機啟動方式](https://github.com/ntustRay/dev-map-lab)
 
 <details>
-<summary>技術探索與推薦文章</summary>
+<summary>專案管理、React 元件與本機編輯器</summary>
 
-<p align="center">
-  <img src="assets/readme/topic-agents.svg" width="232" alt="AI Agents：Tools、Context 與 Harness" />
-  <img src="assets/readme/topic-web.svg" width="232" alt="Web Engineering：TypeScript、React 與資料流" />
-  <img src="assets/readme/topic-performance.svg" width="232" alt="效能與工具：找出瓶頸，驗證改善" />
-</p>
-
-- **圖表與瀏覽器資料**：Query／Render 邊界、座標轉換、DPR 與記憶體成本；也在探索 Web Workers 與 OPFS。
-- **React 與元件 API**：Controlled State、資料契約與驗證。
-- **AI 與工程流程**：Coding Agent 的 Tools、Context 與 Harness，以及 Code Review 和可驗證的完成條件。
-
-### <img src="assets/readme/icons/workflow.svg" width="22" height="22" alt="" /> Agent 的能力，如何受到 Harness 影響？
-
-[**[Insight] Coding Agent 需要多少 Harness？176 組實驗的條件與取捨**](https://ntustray.github.io/mr-blog/posts/coding-agent-harness-176-configurations/)
-
-解讀 Planning、Tools 與 Context 設定的研究結果，釐清條件與取捨，再整理可用於自身工作流的驗證方式。
-
-### <img src="assets/readme/icons/layers.svg" width="22" height="22" alt="" /> 刷題與白板題，怎麼連到職場的工程能力？
-
-[**[Insight] AI 都會寫程式了，刷 LeetCode 還在練什麼？**](https://ntustray.github.io/mr-blog/posts/ai-era-leetcode-thinking/)
-
-從對齊 Spec、Input／Output，到第一版解法、迭代與溝通，整理我認為值得帶回職場的基本功。
-
-### <img src="assets/readme/icons/gauge.svg" width="22" height="22" alt="" /> 工具省下的時間，應該怎麼算？
-
-[**[Insight] Bun + Biome：讓 Agent 每次重跑都快一點**](https://ntustray.github.io/mr-blog/posts/bun-biome-agent-iteration-compound-time/)
-
-以示意試算把環境準備與每輪檢查分開，討論工具省下的時間，如何轉成更有用的回饋。
-
-[瀏覽全部文章 →](https://ntustray.github.io/mr-blog/archive/)
+- **GitHub Kanban** — 把 GitHub repositories 放上六欄看板，用拖曳或 Agent API 更新進度與備註。[開啟看板](https://github-kanban-ntustray.vercel.app/) · [免登入試用](https://github-kanban-ntustray.vercel.app/demo) · [原始碼](https://github.com/ntustRay/github-kanban)
+- **React DateTime Range Picker** — 為圖表和 logs 選取時間區間。元件以時間戳記交換資料，支援 IANA 時區，分開處理編輯中的範圍和已送出的範圍。[試用元件](https://ntustray.github.io/react-datetime-range-picker/) · [npm](https://www.npmjs.com/package/@ntustray/react-datetime-range-picker) · [原始碼](https://github.com/ntustRay/react-datetime-range-picker)
+- **Markdown Reader** — 用 Tauri 與 TypeScript 製作的本機 Markdown 編輯器。[原始碼](https://github.com/ntustRay/markdown-file-reader)
 
 </details>
 
-## <img src="assets/readme/icons/check-check.svg" width="26" height="26" alt="" /> 我如何與 AI 一起工作
+## MR Coding 技術筆記
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/decision-mobile.svg" />
-  <img src="assets/decision.svg" width="900" alt="AI 協助執行，工程師為決策負責。" />
-</picture>
+我用繁體中文記下實作時遇到的問題、試過的做法，以及怎麼驗證結果。
 
-- **Domain Knowledge 決定方向**：理解問題、辨認限制，才能判斷 AI 的答案是否適用。
-- **找 Root Cause，說清楚 Trade-off**：把 AI 輸出當成提案，用證據與 pros／cons 和團隊討論。
-- **先迭代，再增加設計**：從最小可驗證的改動開始，需求與重複出現的問題再決定抽象。
-- **讓「完成」可以驗收**：Spec、Acceptance Criteria（AC）、代表性的 E2E 與 Definition of Done（DoD），都應指向可驗證的結果。
-- **看懂 Diff，才合併**：查證不確定的行為，向團隊或 Domain Expert 請教，讓技術取捨有共同理解。
+- [Coding Agent 需要多少 Harness？](https://ntustray.github.io/mr-blog/posts/coding-agent-harness-176-configurations/) 把研究裡的 176 組實驗拆開看，釐清規劃、工具和上下文設定各自影響了什麼。
+- [AI 都會寫程式了，刷 LeetCode 還在練什麼？](https://ntustray.github.io/mr-blog/posts/ai-era-leetcode-thinking/) 從讀題、對齊輸入輸出到解釋取捨，整理我會帶回工作現場的練習。
+- [Bun + Biome：讓 Agent 每次重跑都快一點](https://ntustray.github.io/mr-blog/posts/bun-biome-agent-iteration-compound-time/) 把一次性的環境準備和每輪檢查分開算，看看工具省下的時間花在哪裡。
+
+[瀏覽所有文章](https://ntustray.github.io/mr-blog/archive/)
 
 <details>
-<summary>最新文章（每日更新）</summary>
+<summary>最新五篇文章，每日更新</summary>
 
 <!-- BLOG:START -->
 - [\[Guide\] PostgreSQL 面試題：兩個請求同時建立標籤，怎麼拿到同一個 ID？](https://ntustray.github.io/mr-blog/posts/interview-postgresql-get-or-create/)
@@ -100,10 +63,12 @@ Dev Map Lab 尚未公開部署，會員收信與完整操作流程仍待驗證�
 
 </details>
 
-<details>
-<summary>更多作品、Repository 動態與語言統計</summary>
+## 我如何與 AI 一起工作
 
-[Markdown Reader](https://github.com/ntustRay/markdown-file-reader)：以 Tauri 與 TypeScript 製作的本機 Markdown 編輯 Side Project。
+我先用領域知識釐清需求，寫下能驗收的行為，再和 Agent 做一個小到可以驗證的改動。遇到異常就一起追根因，保留能重現問題的案例。合併前我會逐段讀 diff，跑過代表性的端到端流程，把還有疑問的取捨帶回團隊討論。
+
+<details>
+<summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
 - [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-11-29</sub>
@@ -114,8 +79,8 @@ Dev Map Lab 尚未公開部署，會員收信與完整操作流程仍待驗證�
 <!-- REPOS:END -->
 
 <p>
-  <img src="assets/stats.svg" alt="公開原創 GitHub Repository 統計" width="48%" />
-  <img src="assets/top-langs.svg" alt="公開原創 Repository 按原始碼位元組計算的語言分布" width="48%" />
+  <img align="top" src="assets/stats.svg" width="380" alt="公開原創 GitHub 專案、Stars 與 Forks 數量" />
+  <img align="top" src="assets/top-langs.svg" width="380" alt="公開原創專案的語言分布，以原始碼位元組計算" />
 </p>
 
 </details>
@@ -123,5 +88,3 @@ Dev Map Lab 尚未公開部署，會員收信與完整操作流程仍待驗證�
 <!-- UPDATED:START -->
 <sub>更新於 2026-11-29 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
-
-<sub>圖示採用 <a href="https://lucide.dev/">Lucide</a>，授權見 <a href="assets/readme/LICENSE-lucide.txt">LICENSE-lucide.txt</a>。</sub>
