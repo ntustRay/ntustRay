@@ -71,11 +71,11 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
+- [rust-auto-shutdown](https://github.com/ntustRay/rust-auto-shutdown) — Windows 自動關機工具：24 小時制時間、每週重複排程、單次倒數與模擬模式，以 Rust 與 egui 製作。 <sub>2026-11-29</sub>
 - [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-11-29</sub>
 - [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-11-29</sub>
 - [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-11-27</sub>
 - [github-kanban](https://github.com/ntustRay/github-kanban) <sub>2026-11-27</sub>
-- [web-authentication-component](https://github.com/ntustRay/web-authentication-component) <sub>2026-11-27</sub>
 <!-- REPOS:END -->
 
 <p>
