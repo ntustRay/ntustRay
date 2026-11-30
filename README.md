@@ -72,11 +72,11 @@
 <summary>最新五篇文章，每日更新</summary>
 
 <!-- BLOG:START -->
+- [\[News\] DuckDB 2.0.1 改了 MERGE 的多筆匹配行為，批次更新前先挑定來源列](https://ntustray.github.io/mr-blog/posts/duckdb-201-merge-source-deduplication/)
+- [\[Guide\] Node.js 面試題：截圖比對一跑，為什麼其他 API 也變慢？](https://ntustray.github.io/mr-blog/posts/interview-node-worker-threads-screenshot-diff/)
 - [\[Guide\] PostgreSQL 面試題：兩個請求同時建立標籤，怎麼拿到同一個 ID？](https://ntustray.github.io/mr-blog/posts/interview-postgresql-get-or-create/)
 - [\[News\] Qwen Code 0.29.0：開 Git worktree 時，Agent 會讀哪份記憶？](https://ntustray.github.io/mr-blog/posts/qwen-code-worktree-workspace-memory/)
 - [\[Guide\] TypeScript 面試題：升到 6.0，為什麼找不到 process？](https://ntustray.github.io/mr-blog/posts/interview-typescript-tsconfig-node-globals/)
-- [\[Guide\] npm 自動發版怎麼驗收？從 CLI tarball 查到 OIDC](https://ntustray.github.io/mr-blog/posts/npm-oidc-release-verification/)
-- [\[Guide\] 用 GA4 做 GitHub Pages 瀏覽量（2）：程式架構、JSON 快取與自動部署](https://ntustray.github.io/mr-blog/posts/ga4-apps-script-page-views-2/)
 <!-- BLOG:END -->
 
 </details>
@@ -85,11 +85,11 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-11-30</sub>
+- [github-kanban](https://github.com/ntustRay/github-kanban) <sub>2026-11-30</sub>
+- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-11-30</sub>
 - [rust-auto-shutdown](https://github.com/ntustRay/rust-auto-shutdown) — Windows 自動關機工具：24 小時制時間、每週重複排程、單次倒數與模擬模式，以 Rust 與 egui 製作。 <sub>2026-11-29</sub>
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-11-29</sub>
-- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-11-29</sub>
 - [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-11-27</sub>
-- [github-kanban](https://github.com/ntustRay/github-kanban) <sub>2026-11-27</sub>
 <!-- REPOS:END -->
 
 <p>
@@ -100,7 +100,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2026-11-29 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2026-11-30 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
