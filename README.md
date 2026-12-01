@@ -114,6 +114,7 @@
 - [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-01</sub>
 - [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-01</sub>
 - [dev-map-lab](https://github.com/ntustRay/dev-map-lab) <sub>2026-11-30</sub>
+- [rust-auto-shutdown](https://github.com/ntustRay/rust-auto-shutdown) — Windows 自動關機工具：24 小時制時間、每週重複排程、單次倒數與模擬模式，以 Rust 與 egui 製作。 <sub>2026-11-29</sub>
 <!-- REPOS:END -->
 
 <p>
