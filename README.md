@@ -110,9 +110,9 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-01</sub>
 - [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-01</sub>
 - [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-01</sub>
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-01</sub>
 - [dev-map-lab](https://github.com/ntustRay/dev-map-lab) <sub>2026-11-30</sub>
 - [rust-auto-shutdown](https://github.com/ntustRay/rust-auto-shutdown) — Windows 自動關機工具：24 小時制時間、每週重複排程、單次倒數與模擬模式，以 Rust 與 egui 製作。 <sub>2026-11-29</sub>
 <!-- REPOS:END -->
@@ -125,7 +125,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2026-12-01 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2026-12-02 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
