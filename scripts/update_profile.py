@@ -18,6 +18,7 @@ BLOG = 'https://ntustray.github.io/mr-blog/rss.xml'
 PROFILE_EXCLUDED_POST_PATHS = {
     '/mr-blog/posts/agent-native-shared-actions-ui-state',
 }
+PROFILE_ARCHIVED_REPOS = {'github-kanban'}
 
 
 def get(url):
@@ -110,8 +111,12 @@ def main():
     if remainder:
         language_rows.append(('其他', f'{remainder / total:.1%}'))
 
-    recent = sorted([r for r in own if not r['archived'] and r['name'].lower() != USER.lower()],
-                    key=lambda r: r['pushed_at'] or '', reverse=True)[:5]
+    excluded_from_recent = {USER.lower(), *PROFILE_ARCHIVED_REPOS}
+    recent = sorted(
+        (r for r in own if not r['archived'] and r['name'].lower() not in excluded_from_recent),
+        key=lambda r: r['pushed_at'] or '',
+        reverse=True,
+    )[:5]
     repo_lines = []
     for r in recent:
         desc = markdown(r['description'] or '')

@@ -7,15 +7,9 @@
 
 工作上用 DuckDB 查詢大量資料，用 React 和 Canvas 把結果畫成可以操作的圖表。下面的 Side Projects 都是 **MingRay 與 Codex 共同開發**的作品。
 
-[MR Coding 技術筆記](https://ntustray.github.io/mr-blog/) · [GitHub Kanban](https://github-kanban-ntustray.vercel.app/) · [所有公開專案](https://github.com/ntustRay?tab=repositories)
+[MR Coding 技術筆記](https://ntustray.github.io/mr-blog/) · [所有公開專案](https://github.com/ntustRay?tab=repositories)
 
 ## <img src="assets/readme/icons/blocks.svg" width="26" height="26" alt="" /> 精選專案
-
-### ChartBuilderLibrary · Canvas 圖表核心
-
-用 TypeScript 和 Canvas 實作數值 XY 軸、資料座標轉換與圖形繪製。密集散點用 `Path2D` 批次繪製，減少逐點呼叫 Canvas API。Storybook 的 CI 透過 Framecheck CLI 比對 PR 前後的圖表截圖。
-
-[Canvas、SVG、WebGL 與 WebGPU 選型筆記](https://ntustray.github.io/mr-blog/posts/tool-review-11-canvas-svg-webgl-webgpu/)
 
 ### Framecheck · Visual Regression Hub
 
@@ -28,12 +22,6 @@
 用 MediaPipe 定位臉部 landmarks，再由 WebGL2 合成唇妝、眼妝與腮紅。可用照片或相機試妝，並排比對原圖與妝效。照片留在裝置上。
 
 [試用 AR 妝容](https://shade-room.vercel.app/)
-
-### GitHub Kanban · Repository 看板與 Agent 協作
-
-用 GitHub App 同步 repositories，以拖曳、優先級與標籤整理進度。使用者和 Agent 都能更新卡片，寫入時檢查版本，避免同時編輯互相覆寫。
-
-[免登入試用](https://github-kanban-ntustray.vercel.app/demo) · [原始碼](https://github.com/ntustRay/github-kanban)
 
 ## <img src="assets/readme/icons/layers.svg" width="26" height="26" alt="" /> 更多共作專案
 
@@ -82,6 +70,17 @@
 | **Dev Map Lab** | JS／TS 題目交給 Worker 裡的 QuickJS WASM 執行，筆記、作答與程式草稿存入 IndexedDB。[原始碼與本機啟動](https://github.com/ntustRay/dev-map-lab) |
 | **Markdown Reader** | 用 Tauri 和 TypeScript 製作的本機 Markdown 編輯器。[原始碼](https://github.com/ntustRay/markdown-file-reader) |
 
+<details>
+<summary>Archive</summary>
+
+### GitHub Kanban · Repository 看板與 Agent 協作
+
+用 GitHub App 同步 repositories，以拖曳、優先級與標籤整理進度。使用者和 Agent 都能更新卡片，寫入時檢查版本，避免同時編輯互相覆寫。
+
+[免登入試用](https://github-kanban-ntustray.vercel.app/demo) · [原始碼](https://github.com/ntustRay/github-kanban)
+
+</details>
+
 ## <img src="assets/readme/icons/check-check.svg" width="26" height="26" alt="" /> 和 Codex 一起開發
 
 合作從一個能重現的問題開始。像是「午夜那筆資料會被算幾次」或「兩個市場的日期不同時，訪客會看到什麼」。先把預期結果說清楚，再一起比較做法、實作和補測試。Code review 時逐段讀 diff，回到同一個情境驗收，遇到不確定的行為，就查原始碼或用最小案例驗證。
@@ -115,7 +114,6 @@
 - [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-01</sub>
 - [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-01</sub>
 - [dev-map-lab](https://github.com/ntustRay/dev-map-lab) <sub>2026-11-30</sub>
-- [github-kanban](https://github.com/ntustRay/github-kanban) <sub>2026-11-30</sub>
 <!-- REPOS:END -->
 
 <p>
