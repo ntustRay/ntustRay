@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="298" viewBox="0 0 380 298" role="img" aria-labelledby="title description">
   <title id="title">語言分布</title>
-  <desc id="description">公開原創專案的原始碼位元組占比，TypeScript 39.6%，HTML 28.8%，JavaScript 11.4%，CSS 7.9%，Python 4.3%，其他 8.0%</desc>
+  <desc id="description">公開原創專案的原始碼位元組占比，TypeScript 39.2%，HTML 28.4%，JavaScript 12.2%，CSS 7.9%，Python 4.3%，其他 8.0%</desc>
   <rect x="0.5" y="0.5" width="379" height="297" rx="4" fill="#252A2B" stroke="#414A48"/>
   <g font-family="Geist, Arial, 'Noto Sans CJK TC', 'Microsoft JhengHei', sans-serif" fill="#EDF0EA" font-size="16">
     <text x="20" y="32" font-size="22" font-weight="600">語言分布</text>
     <text x="20" y="53" font-size="14" fill="#BEC8C3">公開原創專案的原始碼位元組占比</text>
     <path d="M20 66.5H360" stroke="#414A48"/>
     <text x="20" y="91">TypeScript</text>
-    <text x="360" y="91" text-anchor="end" fill="#EDF0EA" font-family="Consolas, monospace">39.6%</text>
+    <text x="360" y="91" text-anchor="end" fill="#EDF0EA" font-family="Consolas, monospace">39.2%</text>
     <rect x="20" y="98" width="340" height="3" fill="#414A48"/>
-    <rect x="20" y="98" width="134.64" height="3" fill="#AFC3A7"/>
+    <rect x="20" y="98" width="133.28" height="3" fill="#AFC3A7"/>
     <text x="20" y="128">HTML</text>
-    <text x="360" y="128" text-anchor="end" fill="#EDF0EA" font-family="Consolas, monospace">28.8%</text>
+    <text x="360" y="128" text-anchor="end" fill="#EDF0EA" font-family="Consolas, monospace">28.4%</text>
     <rect x="20" y="135" width="340" height="3" fill="#414A48"/>
-    <rect x="20" y="135" width="97.92" height="3" fill="#AFC3A7"/>
+    <rect x="20" y="135" width="96.56" height="3" fill="#AFC3A7"/>
     <text x="20" y="165">JavaScript</text>
-    <text x="360" y="165" text-anchor="end" fill="#EDF0EA" font-family="Consolas, monospace">11.4%</text>
+    <text x="360" y="165" text-anchor="end" fill="#EDF0EA" font-family="Consolas, monospace">12.2%</text>
     <rect x="20" y="172" width="340" height="3" fill="#414A48"/>
-    <rect x="20" y="172" width="38.76" height="3" fill="#AFC3A7"/>
+    <rect x="20" y="172" width="41.48" height="3" fill="#AFC3A7"/>
     <text x="20" y="202">CSS</text>
     <text x="360" y="202" text-anchor="end" fill="#EDF0EA" font-family="Consolas, monospace">7.9%</text>
     <rect x="20" y="209" width="340" height="3" fill="#414A48"/>
