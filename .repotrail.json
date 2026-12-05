@@ -1,0 +1,15 @@
+{
+  "publishWorkflow": true,
+  "annotations": [
+    {
+      "from": ".github",
+      "to": "scripts",
+      "kind": "process",
+      "label": "GitHub Actions 以 Python 生成公開 Profile 區段與統計卡",
+      "evidence": {
+        "path": ".github/workflows/update-profile.yml",
+        "fragment": "run: python scripts/update_profile.py"
+      }
+    }
+  ]
+}
