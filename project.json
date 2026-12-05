@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "kind": "github-profile",
+  "entrypoints": [
+    {
+      "path": "README.md",
+      "purpose": "GitHub 公開個人頁與動態區段"
+    },
+    {
+      "path": "scripts/update_profile.py",
+      "purpose": "擷取公開資料並重建 README 標記區與兩張統計卡"
+    },
+    {
+      "path": ".github/workflows/update-profile.yml",
+      "purpose": "依排程或指定路徑變更執行產生器"
+    },
+    {
+      "path": "agents/architecture/README.md",
+      "purpose": "專案架構、主要流程與修改入口"
+    }
+  ],
+  "commands": {
+    "syntax": "python3 -m py_compile scripts/update_profile.py"
+  }
+}

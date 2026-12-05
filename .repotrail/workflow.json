@@ -1,0 +1,35 @@
+{
+  "schema": "repotrail/workflow-v1",
+  "snapshotId": "91d6a3a189f8e3aebe30f6321e12e9cf1826a89370f73e7544f94d14b2faee11",
+  "partial": false,
+  "totals": {
+    "modules": 2,
+    "connections": 0,
+    "annotations": 1
+  },
+  "modules": [
+    {
+      "id": ".github",
+      "label": ".github"
+    },
+    {
+      "id": "scripts",
+      "label": "scripts"
+    }
+  ],
+  "connections": [],
+  "annotations": [
+    {
+      "from": ".github",
+      "to": "scripts",
+      "label": "GitHub Actions 以 Python 生成公開 Profile 區段與統計卡",
+      "kind": "process",
+      "state": "current",
+      "reason": "verified",
+      "evidence": {
+        "path": ".github/workflows/update-profile.yml",
+        "line": 35
+      }
+    }
+  ]
+}
