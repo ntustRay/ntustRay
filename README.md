@@ -97,11 +97,11 @@
 <summary>最新五篇文章，每日更新</summary>
 
 <!-- BLOG:START -->
-- [\[Insight\] 系統設計面試題：Webhook worker 逾時接手，舊回應怎麼處理？](https://ntustray.github.io/mr-blog/posts/interview-webhook-delivery-lease/)
-- [\[News\] TypeScript 7.1 RC 加入 ES2026，為什麼編譯過了，Node.js 還是報錯？](https://ntustray.github.io/mr-blog/posts/typescript-71-es2026-runtime-compatibility/)
-- [\[News\] Codex CLI 0.174.0 能續接 Cloud chat，什麼時候該開新對話？](https://ntustray.github.io/mr-blog/posts/codex-cli-cloud-chat-resume/)
-- [\[Insight\] 效能面試題：Click handler 已經跑完，為什麼 loading 還沒出現？](https://ntustray.github.io/mr-blog/posts/interview-inp-raf-presentation-delay/)
-- [\[Guide\] 關掉相機預覽後，才收到 getUserMedia 的串流怎麼辦？](https://ntustray.github.io/mr-blog/posts/camera-preview-late-stream-cleanup/)
+- [\[Guide\] Day 01｜從一個 Repo Watch 小站看懂 GitHub Actions](https://ntustray.github.io/mr-blog/posts/github-actions-01-repo-watch/)
+- [\[Guide\] Day 02｜寫第一支 Workflow，在 Actions 看見 Push 跑起來](https://ntustray.github.io/mr-blog/posts/github-actions-02-first-workflow/)
+- [\[Guide\] Day 03｜故意改壞一個 Vitest 測試，讓 GitHub 擋住 Merge](https://ntustray.github.io/mr-blog/posts/github-actions-03-pr-quality-gate/)
+- [\[Guide\] Day 04｜從失敗的 Step 定位錯誤，再把 JUnit 報告下載回來](https://ntustray.github.io/mr-blog/posts/github-actions-04-debug-artifact/)
+- [\[Guide\] Day 05｜把靜態站交給 GitHub Pages，核對上線版本](https://ntustray.github.io/mr-blog/posts/github-actions-05-deploy-pages/)
 <!-- BLOG:END -->
 
 </details>
@@ -110,8 +110,8 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-06</sub>
-- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-06</sub>
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-07</sub>
+- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-07</sub>
 - [react-datetime-range-picker](https://github.com/ntustRay/react-datetime-range-picker) — A React date-time range picker. <sub>2026-12-05</sub>
 - [home-way](https://github.com/ntustRay/home-way) — Next.js 14 + Typescript + Clerk Auth + Prisma + Supabase + Tailwind + Shadcn-ui + Zod + Vercel <sub>2026-12-05</sub>
 - [rust-auto-shutdown](https://github.com/ntustRay/rust-auto-shutdown) — Windows 自動關機工具：24 小時制時間、每週重複排程、單次倒數與模擬模式，以 Rust 與 egui 製作。 <sub>2026-12-05</sub>
@@ -125,7 +125,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2026-12-06 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2026-12-07 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
