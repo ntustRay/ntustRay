@@ -97,11 +97,11 @@
 <summary>最新五篇文章，每日更新</summary>
 
 <!-- BLOG:START -->
+- [\[Insight\] Next.js 面試題：同一個截圖網址，為什麼點開是預覽，重新整理卻是完整頁？](https://ntustray.github.io/mr-blog/posts/interview-nextjs-intercepting-routes-preview/)
+- [\[News\] OpenAI Agents SDK JS 0.23.2：核准寄報表前，怎麼確認收件人？](https://ntustray.github.io/mr-blog/posts/openai-agents-js-hosted-mcp-approval-arguments/)
 - [\[Guide\] Framecheck CLI 截圖比對：差 0.1% 的畫面，為什麼 CI 還是綠燈？](https://ntustray.github.io/mr-blog/posts/framecheck-cli-screenshot-tolerances/)
 - [\[Insight\] React 面試題：切回圖表分頁，為什麼還看到舊資料？](https://ntustray.github.io/mr-blog/posts/interview-react-activity-external-store/)
 - [\[News\] Interoperable Context 公開信：換 Coding Agent 後，同一份 Skill 還能跑嗎？](https://ntustray.github.io/mr-blog/posts/interoperable-context-agent-skill-portability/)
-- [\[Insight\] TypeScript 面試題：CSS 匯入漏寫 with，為什麼型別檢查照樣過？](https://ntustray.github.io/mr-blog/posts/interview-typescript-css-import-attributes/)
-- [\[Insight\] JavaScript 面試題：圖表的時間與數值少了一筆，Iterator.zip() 會怎麼處理？](https://ntustray.github.io/mr-blog/posts/interview-javascript-iterator-zip-strict/)
 <!-- BLOG:END -->
 
 </details>
@@ -110,9 +110,9 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-10</sub>
-- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-10</sub>
-- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-10</sub>
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-11</sub>
+- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-11</sub>
+- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-11</sub>
 - [fluent-path](https://github.com/ntustRay/fluent-path) <sub>2026-12-09</sub>
 - [pixel-workbench](https://github.com/ntustRay/pixel-workbench) — Browser-local image workbench: portrait cutout, stickers, face privacy, avatar crops and batch export. <sub>2026-12-08</sub>
 <!-- REPOS:END -->
@@ -125,7 +125,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2026-12-11 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2026-12-12 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
