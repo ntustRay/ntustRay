@@ -97,11 +97,11 @@
 <summary>最新五篇文章，每日更新</summary>
 
 <!-- BLOG:START -->
+- [\[Insight\] 資安面試題：手機不見了，能只靠 Email 重新綁定 Passkey 嗎？](https://ntustray.github.io/mr-blog/posts/interview-passkey-account-recovery/)
+- [\[Guide\] 用 Math.sumPrecise 加總圖表資料，為什麼分批算還是漏掉 1？](https://ntustray.github.io/mr-blog/posts/javascript-sum-precise-chart-chunks/)
 - [\[News\] GPT-6.3 Astra Persistent Mode 值得讓 Coding Agent 多跑幾輪嗎？](https://ntustray.github.io/mr-blog/posts/gpt-6-3-astra-persistent-mode-coding-verification/)
 - [\[Insight\] PostgreSQL 面試題：明明改名成功，為什麼重新整理還看到舊名稱？](https://ntustray.github.io/mr-blog/posts/interview-postgresql-replica-read-your-writes/)
 - [\[Insight\] API 面試題：報表篩選條件塞不進網址，該用 HTTP QUERY 嗎？](https://ntustray.github.io/mr-blog/posts/interview-api-http-query-report-filters/)
-- [\[Guide\] 截圖上的黑框看得見，下載的 PNG 也有遮住嗎？](https://ntustray.github.io/mr-blog/posts/pixel-workbench-screenshot-redaction-png/)
-- [\[Insight\] Node.js 面試題：報表 CLI 逾時後，什麼時候能釋放工作名額？](https://ntustray.github.io/mr-blog/posts/interview-node-subprocess-timeout/)
 <!-- BLOG:END -->
 
 </details>
@@ -110,11 +110,11 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-14</sub>
-- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-14</sub>
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-15</sub>
+- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-15</sub>
+- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-15</sub>
 - [mr-legal](https://github.com/ntustRay/mr-legal) — MR Legal Center · Privacy and terms for MingRay projects in Traditional Chinese and English <sub>2026-12-13</sub>
 - [pixel-workbench](https://github.com/ntustRay/pixel-workbench) — Browser-local image workbench: portrait cutout, stickers, face privacy, avatar crops and batch export. <sub>2026-12-13</sub>
-- [ai-engineer-job-platform](https://github.com/ntustRay/ai-engineer-job-platform) <sub>2026-12-12</sub>
 <!-- REPOS:END -->
 
 <p>
@@ -125,7 +125,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2026-12-15 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2026-12-16 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
