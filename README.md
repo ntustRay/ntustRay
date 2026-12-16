@@ -97,11 +97,11 @@
 <summary>最新五篇文章，每日更新</summary>
 
 <!-- BLOG:START -->
+- [\[Guide\] Canvas 圖表縮放後，怎麼從滑鼠點擊找回原本的座標？](https://ntustray.github.io/mr-blog/posts/canvas-pointer-inverse-transform/)
+- [\[Insight\] 效能面試題：transferSize 是 300，就能判定伺服器回了 304 嗎？](https://ntustray.github.io/mr-blog/posts/interview-resource-timing-transfer-size/)
 - [\[Insight\] 資安面試題：手機不見了，能只靠 Email 重新綁定 Passkey 嗎？](https://ntustray.github.io/mr-blog/posts/interview-passkey-account-recovery/)
 - [\[Guide\] 用 Math.sumPrecise 加總圖表資料，為什麼分批算還是漏掉 1？](https://ntustray.github.io/mr-blog/posts/javascript-sum-precise-chart-chunks/)
 - [\[News\] GPT-6.3 Astra Persistent Mode 值得讓 Coding Agent 多跑幾輪嗎？](https://ntustray.github.io/mr-blog/posts/gpt-6-3-astra-persistent-mode-coding-verification/)
-- [\[Insight\] PostgreSQL 面試題：明明改名成功，為什麼重新整理還看到舊名稱？](https://ntustray.github.io/mr-blog/posts/interview-postgresql-replica-read-your-writes/)
-- [\[Insight\] API 面試題：報表篩選條件塞不進網址，該用 HTTP QUERY 嗎？](https://ntustray.github.io/mr-blog/posts/interview-api-http-query-report-filters/)
 <!-- BLOG:END -->
 
 </details>
@@ -110,11 +110,11 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-15</sub>
-- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-15</sub>
-- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-15</sub>
-- [mr-legal](https://github.com/ntustRay/mr-legal) — MR Legal Center · Privacy and terms for MingRay projects in Traditional Chinese and English <sub>2026-12-13</sub>
-- [pixel-workbench](https://github.com/ntustRay/pixel-workbench) — Browser-local image workbench: portrait cutout, stickers, face privacy, avatar crops and batch export. <sub>2026-12-13</sub>
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-16</sub>
+- [parallel-parking-lab](https://github.com/ntustRay/parallel-parking-lab) — 慢慢停 · 第一人稱路邊停車練習。坐進駕駛座，用左右後視鏡、轉頭觀察與低速控制練習倒車入位。 <sub>2026-12-16</sub>
+- [mr-legal](https://github.com/ntustRay/mr-legal) — MR Legal Center · Privacy and terms for MingRay projects in Traditional Chinese and English <sub>2026-12-16</sub>
+- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-16</sub>
+- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-16</sub>
 <!-- REPOS:END -->
 
 <p>
