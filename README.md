@@ -97,11 +97,11 @@
 <summary>最新五篇文章，每日更新</summary>
 
 <!-- BLOG:START -->
+- [\[Insight\] JavaScript 面試題：兩個元件共用一筆請求，為什麼按重試卻沒發出新請求？](https://ntustray.github.io/mr-blog/posts/interview-javascript-map-promise-retry/)
+- [\[Guide\] PostgreSQL 查紐約一整天，為什麼加 24 小時會漏掉最後一筆？](https://ntustray.github.io/mr-blog/posts/postgres-local-day-dst/)
 - [\[Insight\] 部署面試題：GitHub Actions 一次只部署一版，為什麼新版還會被取消？](https://ntustray.github.io/mr-blog/posts/interview-actions-deploy-queue-order/)
 - [\[Guide\] publint 顯示 All good，為什麼 npm 套件的子路徑還是不能 import？](https://ntustray.github.io/mr-blog/posts/publint-npm-subpath-exports/)
 - [\[News\] Claude Code 開放 MCP events Beta，收到 CI 成功通知，怎麼知道是哪次 push？](https://ntustray.github.io/mr-blog/posts/claude-code-mcp-events-ci/)
-- [\[Insight\] 系統設計面試題：S3 分段上傳後，SHA-256 跟原檔不同就要重傳嗎？](https://ntustray.github.io/mr-blog/posts/interview-s3-multipart-sha256/)
-- [\[Guide\] Canvas 圖表縮放後，怎麼從滑鼠點擊找回原本的座標？](https://ntustray.github.io/mr-blog/posts/canvas-pointer-inverse-transform/)
 <!-- BLOG:END -->
 
 </details>
@@ -110,11 +110,11 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
-- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-18</sub>
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-17</sub>
+- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-19</sub>
+- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-18</sub>
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-18</sub>
 - [dev-map-lab](https://github.com/ntustRay/dev-map-lab) <sub>2026-12-17</sub>
 - [pixel-workbench](https://github.com/ntustRay/pixel-workbench) — Browser-local image workbench: portrait cutout, stickers, face privacy, avatar crops and batch export. <sub>2026-12-17</sub>
-- [react-datetime-range-picker](https://github.com/ntustRay/react-datetime-range-picker) — A React date-time range picker. <sub>2026-12-17</sub>
 <!-- REPOS:END -->
 
 <p>
@@ -125,7 +125,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2026-12-18 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2026-12-19 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
