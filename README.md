@@ -110,7 +110,7 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
-- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-22</sub>
+- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-23</sub>
 - [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-22</sub>
 - [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-22</sub>
 - [dev-map-lab](https://github.com/ntustRay/dev-map-lab) <sub>2026-12-17</sub>
@@ -125,7 +125,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2026-12-23 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2026-12-24 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
