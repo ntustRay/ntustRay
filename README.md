@@ -110,11 +110,11 @@
 <summary>近期 GitHub 動態與語言統計</summary>
 
 <!-- REPOS:START -->
-- [rust-auto-shutdown](https://github.com/ntustRay/rust-auto-shutdown) — Windows 自動關機工具：24 小時制時間、每週重複排程、單次倒數與模擬模式，以 Rust 與 egui 製作。 <sub>2026-12-31</sub>
-- [engineer-stock-data](https://github.com/ntustRay/engineer-stock-data) <sub>2026-12-31</sub>
-- [mr-legal](https://github.com/ntustRay/mr-legal) — MR Legal Center · Privacy and terms for MingRay projects in Traditional Chinese and English <sub>2026-12-30</sub>
-- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2026-12-22</sub>
-- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2026-12-22</sub>
+- [react-datetime-range-picker](https://github.com/ntustRay/react-datetime-range-picker) — A React date-time range picker. <sub>2027-01-02</sub>
+- [pixel-workbench](https://github.com/ntustRay/pixel-workbench) — Browser-local image workbench: portrait cutout, stickers, face privacy, avatar crops and batch export. <sub>2027-01-02</sub>
+- [mr-financial-blog](https://github.com/ntustRay/mr-financial-blog) <sub>2027-01-02</sub>
+- [parallel-parking-lab](https://github.com/ntustRay/parallel-parking-lab) — 慢慢停 · 第一人稱路邊停車練習。坐進駕駛座，用左右後視鏡、轉頭觀察與低速控制練習倒車入位。 <sub>2027-01-02</sub>
+- [mr-blog](https://github.com/ntustRay/mr-blog) <sub>2027-01-02</sub>
 <!-- REPOS:END -->
 
 <p>
@@ -125,7 +125,7 @@
 </details>
 
 <!-- UPDATED:START -->
-<sub>更新於 2027-01-01 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
+<sub>更新於 2027-01-02 · [GitHub Actions 每日更新](https://github.com/ntustRay/ntustRay/actions/workflows/update-profile.yml).</sub>
 <!-- UPDATED:END -->
 
 <sub>章節圖示採用 <a href="https://lucide.dev/">Lucide</a>。<a href="assets/readme/LICENSE-lucide.txt">圖示授權</a></sub>
